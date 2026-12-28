@@ -1,0 +1,11 @@
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+
+# Generated files
+outputs/
